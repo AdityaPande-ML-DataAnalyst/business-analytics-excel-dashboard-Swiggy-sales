@@ -21,8 +21,6 @@ This project demonstrates a business analytics dashboard built in Microsoft Exce
 - Top-performing products and regions
 - Revenue contribution analysis
 
-## Dashboard Preview
-(Add screenshots here)
 
 ## How to Use
 1. Download the Excel file
